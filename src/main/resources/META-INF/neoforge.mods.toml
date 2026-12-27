@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="lirael"
+version="2.0.0"
+displayName="Lirael Companion"
+[[mixins]]
+config="lirael.mixins.json"
+[[dependencies.lirael]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"

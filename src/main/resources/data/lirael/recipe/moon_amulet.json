@@ -1,0 +1,3 @@
+{"type":"minecraft:crafting_shaped","pattern":[" G ","GAG"," B "],
+ "key":{"G":{"item":"minecraft:gold_ingot"},"A":{"item":"minecraft:amethyst_shard"},"B":{"item":"minecraft:bow"}},
+ "result":{"id":"lirael:moon_amulet","count":1}}
