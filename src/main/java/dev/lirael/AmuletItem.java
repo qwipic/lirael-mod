@@ -44,15 +44,16 @@ public class AmuletItem extends Item {
             Lirael l = find(p);
             if (l != null) bring(l, p);
             else if (data(p).hasUUID("lirael") && !p.isShiftKeyDown()) {
-                p.sendSystemMessage(Component.literal(
-                        "Лираэль осталась в незагруженной местности. Вернись к ней. Shift + ПКМ призовёт новую (прогресс сбросится)."));
+                p.displayClientMessage(Component.literal(
+                        "Лираэль далеко. Вернись к ней или Shift + ПКМ призовёт новую (прогресс сбросится)"), true);
             } else {
                 Lirael x = LiraelMod.LIRAEL.get().create(p.serverLevel());
                 x.moveTo(p.getX(), p.getY(), p.getZ(), p.getYRot(), 0);
                 x.tame(p);
+                x.event(Live.SPAWN);
+                x.greetSoon();
                 p.serverLevel().addFreshEntity(x);
                 data(p).putUUID("lirael", x.getUUID());
-                p.sendSystemMessage(Component.literal("§6Лираэль§r: Ты звал? Теперь я с тобой."));
             }
         }
         return InteractionResultHolder.sidedSuccess(stack, level.isClientSide);

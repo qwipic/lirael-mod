@@ -3,7 +3,7 @@ loaderVersion="[4,)"
 license="All Rights Reserved"
 [[mods]]
 modId="lirael"
-version="2.0.0"
+version="4.0.0"
 displayName="Lirael Companion"
 [[mixins]]
 config="lirael.mixins.json"

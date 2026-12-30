@@ -22,7 +22,7 @@ public class LiraelCamera {
         for (Lirael l : p.level().getEntitiesOfClass(Lirael.class, p.getBoundingBox().inflate(3),
                 x -> p.getUUID().equals(x.getOwnerUUID()))) {
             Action a = l.pose();
-            if (a != null && a != Action.SIT && a != Action.HANDS) partner = l;
+            if (a != null && a != Action.SIT && a != Action.HANDS && a != Action.CAMPFIRE) partner = l;
         }
         boolean moving = p.input.up || p.input.down || p.input.left || p.input.right || p.input.jumping || p.hurtTime > 0;
         if (partner != null && !moving) {
